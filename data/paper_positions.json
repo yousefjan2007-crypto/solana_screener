@@ -1098,5 +1098,15 @@
     "tokens_remaining_raw": 23403875208,
     "realized_usd": 0.0,
     "closed": false
+  },
+  "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": {
+    "symbol": "MoonDoge",
+    "tier": "A",
+    "opened_ts": 1795977891.5702493,
+    "cost_usd": 10.0,
+    "tokens_raw": 29434036333,
+    "tokens_remaining_raw": 29434036333,
+    "realized_usd": 0.0,
+    "closed": false
   }
 }

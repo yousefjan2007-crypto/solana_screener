@@ -1118,5 +1118,15 @@
     "tokens_remaining_raw": 11471035101,
     "realized_usd": 0.0,
     "closed": false
+  },
+  "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": {
+    "symbol": "NOCLAUDE",
+    "tier": "A",
+    "opened_ts": 1798053662.1783302,
+    "cost_usd": 10.0,
+    "tokens_raw": 36556568046,
+    "tokens_remaining_raw": 36556568046,
+    "realized_usd": 0.0,
+    "closed": false
   }
 }

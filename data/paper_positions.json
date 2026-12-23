@@ -1125,8 +1125,8 @@
     "opened_ts": 1798053662.1783302,
     "cost_usd": 10.0,
     "tokens_raw": 36556568046,
-    "tokens_remaining_raw": 36556568046,
-    "realized_usd": 0.0,
-    "closed": false
+    "tokens_remaining_raw": 0,
+    "realized_usd": 0.044395,
+    "closed": true
   }
 }

@@ -1128,5 +1128,15 @@
     "tokens_remaining_raw": 0,
     "realized_usd": 0.044395,
     "closed": true
+  },
+  "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
+    "symbol": "QUINNIE",
+    "tier": "A",
+    "opened_ts": 1798624657.206097,
+    "cost_usd": 10.0,
+    "tokens_raw": 51958441604,
+    "tokens_remaining_raw": 51958441604,
+    "realized_usd": 0.0,
+    "closed": false
   }
 }
